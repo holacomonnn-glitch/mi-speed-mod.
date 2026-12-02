@@ -1,0 +1,17 @@
+{
+	"geode": "4.4.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "holacomonnn-glitch.speed-hack",
+	"name": "Speed Hack",
+	"version": "1.0.0",
+	"developer": "holacomonnn-glitch",
+	"description": "Speed hack para practicar en local.",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	}
+}
